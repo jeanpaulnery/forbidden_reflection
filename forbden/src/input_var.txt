@@ -1,0 +1,12 @@
+&input_vars
+  intensity_only      = .False.
+  parallel            = .False.
+  plot_charge_density = .False.
+  sigma               = 0.1
+
+  ! File paths
+  gstore_file         = '/absolute/path/to/your/heavy/runo_GSTORE.nc'
+  wfk_file            = '/absolute/path/to/your/heavy/runo_WFK.nc'
+  eig_file            = '/absolute/path/to/your/heavy/runo_EIG.nc'
+  den_file            = '/absolute/path/to/your/heavy/runo_DEN.nc'
+/

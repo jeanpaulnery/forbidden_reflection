@@ -1,0 +1,13 @@
+/*
+!.gitignore
+!forbden/
+# !npden/        uncomment when npden is cleaned
+forbden/build/
+forbden/old/
+forbden/history/
+forbden/.vscode/
+forbden/copy_to_marenostrum.sh
+*.zip
+*.o
+*.mod
+.DS_Store
